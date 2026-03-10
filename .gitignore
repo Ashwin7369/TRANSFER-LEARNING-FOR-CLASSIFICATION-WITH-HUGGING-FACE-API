@@ -1,0 +1,16 @@
+# Python environments
+venv/
+.env
+
+# Data and Models
+processed_data/
+transfer_learning_experiment/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Mac OS
+.DS_Store
